@@ -40,7 +40,8 @@ onLinkNavigate(async (f toPath }) → {
       pseudoElement: "::view-transition-new(root)"
     });
   });
-}```
+} 
+```
 
 Deze code laat zien hoe je een soepele overgang kunt creëren bij het navigeren tussen pagina's op een website. Wanneer een link wordt aangeklikt, begint de transitie naar de nieuwe pagina. De oude inhoud wordt vervangen door de nieuwe inhoud (content), terwijl een overgangselement (transition) wordt geactiveerd. Zodra de overgang gereed is (ready), wordt een animatie toegepast op het hoofdelement van de documentstructuur (document.documentElement). Deze animatie verandert geleidelijk de clipPath eigenschap van het element, waardoor een visuele overgangseffect ontstaat van een kleine cirkel naar een grotere cirkel op het scherm.
 
