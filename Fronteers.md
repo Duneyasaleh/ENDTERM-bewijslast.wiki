@@ -49,6 +49,6 @@ Door het gebruik van geavanceerde JavaScript-animatietechnieken en CSS-clipPath 
 
 Het begrijpen en toepassen van dergelijke codefragmenten stelt ontwikkelaars in staat om interactieve en boeiende webervaringen te creëren die de verwachtingen van gebruikers overtreffen. Het is een illustratie van de voortdurende evolutie en innovatie binnen de webontwikkelingsgemeenschap.
 
-
-
 Al met al waren het informatieve en boeiende presentaties die veel inzicht gaven in verschillende aspecten van webontwikkeling.
+
+![image](https://github.com/Duneyasaleh/ENDTERM-bewijslast/assets/54691201/9622468e-b09f-43f0-b7da-62812be1d961)
