@@ -25,7 +25,7 @@ Al met al is dit een innovatieve benadering die de presentatie van projecten naa
 Jad zal iets vertellen over de View Transitions API en zijn ervaringen met Web Performance Consulting. Hij werkt veel met JavaScript, TypeScript, HTML en CSS. Hij deelde een interessante ervaring met een AI-bot van een hotel waar hij verbleef. Jad demonstreerde ook het gebruik van de View Transitions API voor het maken van animaties op een website. Hij liet zien hoe je elementen kunt animeren en verschillende scenario's kunt toepassen.
 
 De code die Jad heeft gepresenteerd was bijzonder interessant en biedt een kijkje in geavanceerde technieken voor het verbeteren van webervaringen. Een voorbeeld van zo'n codefragment is:
-`js
+```js
 onLinkNavigate(async (f toPath }) → {
   const transition = document.startViewTransition(() → {
     document.body.innerHTML = content;
@@ -40,7 +40,7 @@ onLinkNavigate(async (f toPath }) → {
       pseudoElement: "::view-transition-new(root)"
     });
   });
-}`
+}```
 Deze code laat zien hoe je een soepele overgang kunt creëren bij het navigeren tussen pagina's op een website. Wanneer een link wordt aangeklikt, begint de transitie naar de nieuwe pagina. De oude inhoud wordt vervangen door de nieuwe inhoud (content), terwijl een overgangselement (transition) wordt geactiveerd. Zodra de overgang gereed is (ready), wordt een animatie toegepast op het hoofdelement van de documentstructuur (document.documentElement). Deze animatie verandert geleidelijk de clipPath eigenschap van het element, waardoor een visuele overgangseffect ontstaat van een kleine cirkel naar een grotere cirkel op het scherm.
 
 Door het gebruik van geavanceerde JavaScript-animatietechnieken en CSS-clipPath eigenschappen, kan deze code bijdragen aan het verbeteren van de gebruikerservaring op een website. Het biedt een vloeiende en elegante manier om van de ene pagina naar de andere te navigeren, wat de algehele bruikbaarheid en aantrekkelijkheid van de website ten goede komt.
