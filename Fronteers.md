@@ -41,6 +41,7 @@ onLinkNavigate(async (f toPath }) → {
     });
   });
 }```
+
 Deze code laat zien hoe je een soepele overgang kunt creëren bij het navigeren tussen pagina's op een website. Wanneer een link wordt aangeklikt, begint de transitie naar de nieuwe pagina. De oude inhoud wordt vervangen door de nieuwe inhoud (content), terwijl een overgangselement (transition) wordt geactiveerd. Zodra de overgang gereed is (ready), wordt een animatie toegepast op het hoofdelement van de documentstructuur (document.documentElement). Deze animatie verandert geleidelijk de clipPath eigenschap van het element, waardoor een visuele overgangseffect ontstaat van een kleine cirkel naar een grotere cirkel op het scherm.
 
 Door het gebruik van geavanceerde JavaScript-animatietechnieken en CSS-clipPath eigenschappen, kan deze code bijdragen aan het verbeteren van de gebruikerservaring op een website. Het biedt een vloeiende en elegante manier om van de ene pagina naar de andere te navigeren, wat de algehele bruikbaarheid en aantrekkelijkheid van de website ten goede komt.
